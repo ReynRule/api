@@ -5,19 +5,25 @@
  },
  "users": {
   "ReynRule": {
-   "lastWave": 2979172,
+   "lastWave": 2979210,
    "hours": {
     "2026-12-12T01": {
-     "count": 70,
-     "gain": 280
+     "count": 73,
+     "gain": 318
     }
    },
    "jumps": {
-    "total": 0,
+    "total": 1,
     "j10": 0,
     "j20": 0,
-    "j30": 0,
-    "hours": {}
+    "j30": 1,
+    "hours": {
+     "2026-12-12T01": {
+      "j10": 0,
+      "j20": 0,
+      "j30": 1
+     }
+    }
    },
    "past": [
     {
@@ -83,11 +89,11 @@
    ]
   },
   "DP_ASURA": {
-   "lastWave": 19115644,
+   "lastWave": 19115662,
    "hours": {
     "2026-12-12T01": {
-     "count": 102,
-     "gain": 675
+     "count": 105,
+     "gain": 693
     }
    },
    "jumps": {
@@ -161,11 +167,11 @@
    ]
   },
   "S_Raikkonen": {
-   "lastWave": 1711887,
+   "lastWave": 1711899,
    "hours": {
     "2026-12-12T01": {
-     "count": 17,
-     "gain": 68
+     "count": 20,
+     "gain": 80
     }
    },
    "jumps": {
@@ -317,11 +323,11 @@
    ]
   },
   "SKL_CAZcaz": {
-   "lastWave": 2349716,
+   "lastWave": 2349724,
    "hours": {
     "2026-12-12T01": {
-     "count": 104,
-     "gain": 416
+     "count": 106,
+     "gain": 424
     }
    },
    "jumps": {
@@ -395,11 +401,11 @@
    ]
   },
   "S_seungheeee": {
-   "lastWave": 3803806,
+   "lastWave": 3803818,
    "hours": {
     "2026-12-12T01": {
-     "count": 99,
-     "gain": 594
+     "count": 101,
+     "gain": 606
     }
    },
    "jumps": {
@@ -906,11 +912,11 @@
    ]
   },
   "SKL_dakryoja": {
-   "lastWave": 3090039,
+   "lastWave": 3090047,
    "hours": {
     "2026-12-12T01": {
-     "count": 100,
-     "gain": 400
+     "count": 102,
+     "gain": 408
     }
    },
    "jumps": {
@@ -979,11 +985,11 @@
    ]
   },
   "SD_yungicecube": {
-   "lastWave": 18129965,
+   "lastWave": 18129977,
    "hours": {
     "2026-12-12T01": {
-     "count": 99,
-     "gain": 396
+     "count": 102,
+     "gain": 408
     }
    },
    "jumps": {
@@ -1052,11 +1058,11 @@
    ]
   },
   "Rith": {
-   "lastWave": 6017465,
+   "lastWave": 6017480,
    "hours": {
     "2026-12-12T01": {
-     "count": 105,
-     "gain": 525
+     "count": 108,
+     "gain": 540
     }
    },
    "jumps": {
@@ -1193,11 +1199,11 @@
    ]
   },
   "SD_Dadagamer11": {
-   "lastWave": 6019720,
+   "lastWave": 6019732,
    "hours": {
     "2026-12-12T01": {
-     "count": 103,
-     "gain": 412
+     "count": 106,
+     "gain": 424
     }
    },
    "jumps": {
@@ -1334,11 +1340,11 @@
    ]
   },
   "S_BottleMouse": {
-   "lastWave": 3479517,
+   "lastWave": 3479532,
    "hours": {
     "2026-12-12T01": {
-     "count": 18,
-     "gain": 90
+     "count": 21,
+     "gain": 105
     }
    },
    "jumps": {
@@ -1407,11 +1413,11 @@
    ]
   },
   "Aurora": {
-   "lastWave": 7448733,
+   "lastWave": 7448751,
    "hours": {
     "2026-12-12T01": {
-     "count": 99,
-     "gain": 594
+     "count": 102,
+     "gain": 612
     }
    },
    "jumps": {
@@ -1480,11 +1486,11 @@
    ]
   },
   "UD_4203": {
-   "lastWave": 2567600,
+   "lastWave": 2567608,
    "hours": {
     "2026-12-12T01": {
-     "count": 71,
-     "gain": 284
+     "count": 73,
+     "gain": 292
     }
    },
    "jumps": {
@@ -1830,11 +1836,11 @@
    ]
   },
   "UD_JSCC": {
-   "lastWave": 2446545,
+   "lastWave": 2446564,
    "hours": {
     "2026-12-12T01": {
-     "count": 105,
-     "gain": 695
+     "count": 108,
+     "gain": 714
     }
    },
    "jumps": {
@@ -1903,11 +1909,11 @@
    ]
   },
   "UD_JSCCC": {
-   "lastWave": 1057282,
+   "lastWave": 1057299,
    "hours": {
     "2026-12-12T01": {
-     "count": 105,
-     "gain": 582
+     "count": 108,
+     "gain": 599
     }
    },
    "jumps": {
@@ -2049,11 +2055,11 @@
    ]
   },
   "S_pikoo2": {
-   "lastWave": 7084236,
+   "lastWave": 7084248,
    "hours": {
     "2026-12-12T01": {
-     "count": 97,
-     "gain": 388
+     "count": 100,
+     "gain": 400
     }
    },
    "jumps": {
@@ -2185,11 +2191,11 @@
    ]
   },
   "sayonara pan": {
-   "lastWave": 4684013,
+   "lastWave": 4684023,
    "hours": {
     "2026-12-12T01": {
-     "count": 98,
-     "gain": 490
+     "count": 100,
+     "gain": 500
     }
    },
    "jumps": {
@@ -2253,11 +2259,11 @@
    ]
   },
   "UD_JSC": {
-   "lastWave": 6436343,
+   "lastWave": 6436363,
    "hours": {
     "2026-12-12T01": {
-     "count": 107,
-     "gain": 708
+     "count": 110,
+     "gain": 728
     }
    },
    "jumps": {
@@ -2447,11 +2453,11 @@
    ]
   },
   "SKL_Mammoth": {
-   "lastWave": 2570291,
+   "lastWave": 2570307,
    "hours": {
     "2026-12-12T01": {
-     "count": 105,
-     "gain": 587
+     "count": 108,
+     "gain": 603
     }
    },
    "jumps": {
@@ -2709,11 +2715,11 @@
    ]
   },
   "S_ting_min": {
-   "lastWave": 1867509,
+   "lastWave": 1867521,
    "hours": {
     "2026-12-12T01": {
-     "count": 105,
-     "gain": 420
+     "count": 108,
+     "gain": 432
     }
    },
    "jumps": {
@@ -3390,11 +3396,11 @@
    ]
   },
   "S_Occi": {
-   "lastWave": 5803059,
+   "lastWave": 5803077,
    "hours": {
     "2026-12-12T01": {
-     "count": 105,
-     "gain": 630
+     "count": 108,
+     "gain": 648
     }
    },
    "jumps": {
@@ -3534,11 +3540,11 @@
    ]
   },
   "DarkXenon": {
-   "lastWave": 64494,
+   "lastWave": 64498,
    "hours": {
     "2026-12-12T01": {
-     "count": 37,
-     "gain": 96
+     "count": 39,
+     "gain": 100
     }
    },
    "jumps": {
@@ -3709,11 +3715,11 @@
    ]
   },
   "MITO_REBORN": {
-   "lastWave": 28621,
+   "lastWave": 28627,
    "hours": {
     "2026-12-12T01": {
-     "count": 63,
-     "gain": 189
+     "count": 65,
+     "gain": 195
     }
    },
    "jumps": {
@@ -3773,5 +3779,5 @@
    ]
   }
  },
- "updated": 1797010844913
+ "updated": 1797010906914
 }
